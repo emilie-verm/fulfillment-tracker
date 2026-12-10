@@ -33,6 +33,7 @@ export const EXCEPTION_TYPE_LABELS: Record<ExceptionType, string> = {
   WRONG_ITEM: "Wrong item shipped",
   ADDRESS_UPDATE: "Address update",
   GIFT_NOTE: "Gift note",
+  MERCH: "Merch - check with Emilie + retail first",
   OTHER: "Other",
 };
 
@@ -58,6 +59,7 @@ export const PRODUCT_RESOLUTION_TYPES: ExceptionType[] = [
   "DAMAGED",
   "LOST",
   "WRONG_ITEM",
+  "MERCH",
   "OTHER",
 ];
 

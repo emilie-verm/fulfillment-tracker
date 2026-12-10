@@ -22,6 +22,7 @@ const EXCEPTION_TYPES = [
   "WRONG_ITEM",
   "ADDRESS_UPDATE",
   "GIFT_NOTE",
+  "MERCH",
   "OTHER",
 ] as const;
 const RESOLUTION_TYPES = [

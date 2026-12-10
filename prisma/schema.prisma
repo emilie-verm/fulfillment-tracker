@@ -30,6 +30,7 @@ enum ExceptionType {
   WRONG_ITEM
   ADDRESS_UPDATE
   GIFT_NOTE
+  MERCH // Merch orders — check with Emilie + retail before acting
   OTHER
 }
 
